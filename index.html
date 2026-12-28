@@ -1,1 +1,93 @@
-This is SPORK
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Orion OIDC Endpoints</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 40px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Fixed typo: changed 'list-head-type' to 'list-style-type' */
+    ul {
+      list-style-type: square;
+    }
+
+    li {
+      line-height: 50px;
+    }
+
+    a {
+      color: #0056b3;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #eee;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Orion Spork OIDC Discovery Directory</h2>
+  <hr>
+
+  <ul>
+    <!-- 1. Spork Fusion -->
+    <li>
+      <strong>Fusion Spork - https://spork.fusion.navy.mil</strong>
+      <a href="/spork-fusion/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-fusion/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+
+    <!-- 2. Spork Plus -->
+    <li>
+      <strong>Spork Plus - https://spork-plus.fusion.navy.mil</strong>
+      <a href="/spork-plus/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-plus/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+
+    <!-- 3. Spork NAVAIR -->
+    <li>
+      <strong>NAVAIR Spork - https://spork.navair1.navy.mil</strong>
+      <a href="/spork-navair/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-navair/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+
+    <!-- 4. Spork NAVWAR -->
+    <li>
+      <strong>NAVWAR Spork - https://spork.navwar.fusion.navy.mil</strong>
+      <a href="/spork-navwar/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-navwar/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+
+    <!-- 5. Spork NAVSEA -->
+    <li>
+      <strong>NAVSEA Spork - https://spork.navsea.navy.mil</strong>
+      <a href="/spork-navsea/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-navsea/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+
+    <!-- 6. Spork NRE -->
+    <li>
+      <strong>NRE Spork - https://spork.nre.navy.mil</strong>
+      <a href="/spork-nre/.well-known/openid-configuration">OpenID Configuration</a> |
+      <a href="/spork-nre/oauth/discovery/keys">JWKS Keys</a>
+    </li>
+  </ul>
+
+</body>
+
+</html>

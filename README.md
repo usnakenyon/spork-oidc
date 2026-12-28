@@ -1,2 +1,0 @@
-# spork-oidc
-Spork OIDC
